@@ -1,4 +1,4 @@
-<h1># code-BSL</h1>
+<h1><b># code-BSL</b></h1>
 
 <h2>B. Analisis Perlindungan HAKI Produk</h2>
 <h3>1.Hak Cipta (Copyright):</h3>
@@ -24,7 +24,7 @@ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi pencatatan stok s
 
 MIT License
 
-Copyright (c) 2026 Laysa Amalia
+Copyright (c) 2026 NIKO-star69
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
