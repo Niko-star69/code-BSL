@@ -7,7 +7,7 @@
 <p>Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file layout, skema warna, dan ikon kustom).</p>
 <p>Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk pencatatan stok barang.</p>
 <p>Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Laysa Amalia. Seluruh hak dilindungi undang-undang</p>
-<h3><2.Merek (Trademark):</h3>
+<h3>2.Merek (Trademark):</h3>
 Nama Brand: Pencatatan Stok Barang BSL
 Logo & Elemen Visual: Logo monokrom biru tua bergaya vintage-minimalis dengan ikon kepala sapi line-art berlabel 'EST. 2017', berpadu tipografi sans-serif tegas dan ornamen panah.
 <p img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/b14f7e7b-9d4a-4d83-9a07-cca6e8c2a801"></p>
@@ -17,10 +17,10 @@ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi pencatatan stok s
 
 
 <h2>C. Pemilihan Lisensi Distribusi</h2>
-<p>1.Jenis Lisensi Yang Dipilih: MIT License</p>
-<p>2.Alasan Pemilihan Lisensi:</p>
+<h3>1.Jenis Lisensi Yang Dipilih: MIT License</h3>
+<h3>2.Alasan Pemilihan Lisensi:</h3>
 <p>Saya memilih MIT License karena ingin aplikasi Pencatatan Stok Barang dapat dimanfaatkan secara luas oleh komunitas developer lain untuk dipelajari dan dikembangkan lebih lanjut. Lisensi ini fleksibel namun tetap melindungi nama saya sebagai pembuat asli melalui kewajiban pencantuman atribusi.</p>
-<p>3.Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):</p>
+<h3>3.Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):</h3>
 
 MIT License
 
