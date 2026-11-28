@@ -1,26 +1,26 @@
-<me># code-BSL</me>
+<h1># code-BSL</h1>
 
-B. Analisis Perlindungan HAKI Produk
-1.Hak Cipta (Copyright):
-○Objek Yang Dilindungi:
+<h2>B. Analisis Perlindungan HAKI Produk</h2>
+<h3>1.Hak Cipta (Copyright):</h3>
+<p>Objek Yang Dilindungi:</p>
 <p>Kode Sumber (Source Code) Flutter/Dart untuk antarmuka pengguna (frontend) dan MySql (backend).<p>
 <p>Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Canva (file layout, skema warna, dan ikon kustom).</p>
 <p>Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk pencatatan stok barang.</p>
 <p>Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Laysa Amalia. Seluruh hak dilindungi undang-undang</p>
-2.Merek (Trademark):
-○Nama Brand: Pencatatan Stok Barang BSL
-○Logo & Elemen Visual: Logo monokrom biru tua bergaya vintage-minimalis dengan ikon kepala sapi line-art berlabel 'EST. 2017', berpadu tipografi sans-serif tegas dan ornamen panah.
+<h3><2.Merek (Trademark):</h3>
+Nama Brand: Pencatatan Stok Barang BSL
+Logo & Elemen Visual: Logo monokrom biru tua bergaya vintage-minimalis dengan ikon kepala sapi line-art berlabel 'EST. 2017', berpadu tipografi sans-serif tegas dan ornamen panah.
 <p img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/b14f7e7b-9d4a-4d83-9a07-cca6e8c2a801"></p>
 
 
 Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi pencatatan stok serupa dengan nama atau logo yang membingungkan konsumen.
 
 
-C. Pemilihan Lisensi Distribusi
-1.Jenis Lisensi Yang Dipilih: MIT License
-2.Alasan Pemilihan Lisensi:
-Saya memilih MIT License karena ingin aplikasi Pencatatan Stok Barang dapat dimanfaatkan secara luas oleh komunitas developer lain untuk dipelajari dan dikembangkan lebih lanjut. Lisensi ini fleksibel namun tetap melindungi nama saya sebagai pembuat asli melalui kewajiban pencantuman atribusi.
-3.Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):
+<h2>C. Pemilihan Lisensi Distribusi</h2>
+<p>1.Jenis Lisensi Yang Dipilih: MIT License</p>
+<p>2.Alasan Pemilihan Lisensi:</p>
+<p>Saya memilih MIT License karena ingin aplikasi Pencatatan Stok Barang dapat dimanfaatkan secara luas oleh komunitas developer lain untuk dipelajari dan dikembangkan lebih lanjut. Lisensi ini fleksibel namun tetap melindungi nama saya sebagai pembuat asli melalui kewajiban pencantuman atribusi.</p>
+<p>3.Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):</p>
 
 MIT License
 
