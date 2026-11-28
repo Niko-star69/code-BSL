@@ -1,4 +1,4 @@
-<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/459b9081-10ec-49ae-9327-6c2665ff38ad" /># code-BSL
+# code-BSL
 
 B. Analisis Perlindungan HAKI Produk
 1.Hak Cipta (Copyright):
@@ -9,7 +9,7 @@ B. Analisis Perlindungan HAKI Produk
 <p>Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Laysa Amalia. Seluruh hak dilindungi undang-undang</p>
 2.Merek (Trademark):
 ○Nama Brand: Pencatatan Stok Barang BSL
-○Logo & Elemen Visual: Logo monokrom biru tua bergaya vintage-minimalis dengan ikon kepala sapi line-art berlabel 'EST. 2017', berpadu tipografi sans-serif tegas dan ornamen panah.<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/b14f7e7b-9d4a-4d83-9a07-cca6e8c2a801" />
+○Logo & Elemen Visual: Logo monokrom biru tua bergaya vintage-minimalis dengan ikon kepala sapi line-art berlabel 'EST. 2017', berpadu tipografi sans-serif tegas dan ornamen panah.<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/b14f7e7b-9d4a-4d83-9a07-cca6e8c2a801" />
 
 
 ○Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi pencatatan stok serupa dengan nama atau logo yang membingungkan konsumen.
